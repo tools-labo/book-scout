@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:49:47.222Z",
-  "updatedAtJst": "2026-12-01 19:49:47",
+  "updatedAt": "2026-12-02T08:56:32.399Z",
+  "updatedAtJst": "2026-12-02 17:56:32",
   "dataset": "book_scout_events",
   "days": 30,
   "outputs": [
@@ -13,12 +13,12 @@
     {
       "id": "recent_200",
       "file": "recent_200.json",
-      "rows": 633
+      "rows": 671
     },
     {
       "id": "work_view_by_series",
       "file": "work_view_by_series.json",
-      "rows": 353
+      "rows": 360
     },
     {
       "id": "vote_by_series",
@@ -73,7 +73,7 @@
     {
       "id": "rising_work_view_since_20260227",
       "file": "rising_work_view_since_20260227.json",
-      "rows": 379
+      "rows": 386
     }
   ]
 }
