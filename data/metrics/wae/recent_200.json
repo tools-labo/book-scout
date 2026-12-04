@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T11:27:45.128Z",
-  "updatedAtJst": "2026-12-03 20:27:45",
+  "updatedAt": "2026-12-04T07:51:50.432Z",
+  "updatedAtJst": "2026-12-04 16:51:50",
   "dataset": "book_scout_events",
   "days": 30,
   "id": "recent_200",
@@ -8735,49 +8735,10 @@
       "aud": "",
       "mag": "",
       "rating": null
-    },
-    {
-      "timestamp": "2026-09-02 17:44:07",
-      "timestampJst": "2026-09-03 02:44:07",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "終わりのセラフ",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
-    },
-    {
-      "timestamp": "2026-09-02 06:01:35",
-      "timestampJst": "2026-09-02 15:01:35",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "正反対な君と僕",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
-    },
-    {
-      "timestamp": "2026-09-02 03:37:43",
-      "timestampJst": "2026-09-02 12:37:43",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "ラブ ひな",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
     }
   ],
   "raw": {
-    "rows": 671,
-    "rows_before_limit_at_least": 671
+    "rows": 668,
+    "rows_before_limit_at_least": 668
   }
 }
