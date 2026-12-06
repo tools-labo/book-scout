@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:12:54.737Z",
-  "updatedAtJst": "2026-12-06 08:12:54",
+  "updatedAt": "2026-12-06T03:56:58.171Z",
+  "updatedAtJst": "2026-12-06 12:56:58",
   "dataset": "book_scout_events",
   "days": 30,
   "id": "recent_200",
@@ -8683,62 +8683,10 @@
       "aud": "",
       "mag": "",
       "rating": null
-    },
-    {
-      "timestamp": "2026-09-04 23:48:52",
-      "timestampJst": "2026-09-05 08:48:52",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "ひらやすみ",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
-    },
-    {
-      "timestamp": "2026-09-04 23:21:12",
-      "timestampJst": "2026-09-05 08:21:12",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "ナナとカオル",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
-    },
-    {
-      "timestamp": "2026-09-04 21:01:15",
-      "timestampJst": "2026-09-05 06:01:15",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "進撃の巨人 外伝 悔いなき選択",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
-    },
-    {
-      "timestamp": "2026-09-04 17:59:01",
-      "timestampJst": "2026-09-05 02:59:01",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "ドリフターズ",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
     }
   ],
   "raw": {
-    "rows": 668,
-    "rows_before_limit_at_least": 668
+    "rows": 664,
+    "rows_before_limit_at_least": 664
   }
 }
