@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:10:22.785Z",
-  "updatedAtJst": "2026-12-08 00:10:22",
+  "updatedAt": "2026-12-08T04:19:46.744Z",
+  "updatedAtJst": "2026-12-08 13:19:46",
   "dataset": "book_scout_events",
   "days": 30,
   "id": "recent_200",
@@ -9476,23 +9476,10 @@
       "aud": "",
       "mag": "",
       "rating": null
-    },
-    {
-      "timestamp": "2026-09-06 12:09:37",
-      "timestampJst": "2026-09-06 21:09:37",
-      "type": "work_view",
-      "schema": "v2",
-      "page": "work",
-      "seriesKey": "ちょびっツ",
-      "mood": "",
-      "genre": "",
-      "aud": "",
-      "mag": "",
-      "rating": null
     }
   ],
   "raw": {
-    "rows": 726,
-    "rows_before_limit_at_least": 726
+    "rows": 725,
+    "rows_before_limit_at_least": 725
   }
 }
