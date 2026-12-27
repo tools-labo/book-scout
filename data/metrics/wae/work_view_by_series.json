@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:42:04.002Z",
-  "updatedAtJst": "2026-12-28 04:42:04",
+  "updatedAt": "2026-12-27T23:47:45.288Z",
+  "updatedAtJst": "2026-12-28 08:47:45",
   "dataset": "book_scout_events",
   "days": 30,
   "id": "work_view_by_series",
@@ -173,11 +173,11 @@
       "n": "11"
     },
     {
-      "seriesKey": "アフターゴッド",
+      "seriesKey": "トモダチゲーム",
       "n": "11"
     },
     {
-      "seriesKey": "トモダチゲーム",
+      "seriesKey": "アフターゴッド",
       "n": "11"
     },
     {
@@ -497,6 +497,10 @@
       "n": "6"
     },
     {
+      "seriesKey": "アオアシ",
+      "n": "6"
+    },
+    {
       "seriesKey": "暁のヨナ",
       "n": "6"
     },
@@ -597,15 +601,15 @@
       "n": "5"
     },
     {
-      "seriesKey": "神様はじめました",
-      "n": "5"
-    },
-    {
       "seriesKey": "とつくにの少女",
       "n": "5"
     },
     {
       "seriesKey": "葬送のフリーレン",
+      "n": "5"
+    },
+    {
+      "seriesKey": "神様はじめました",
       "n": "5"
     },
     {
@@ -625,11 +629,11 @@
       "n": "5"
     },
     {
-      "seriesKey": "徒然チルドレン",
+      "seriesKey": "ストロボ・エッジ",
       "n": "5"
     },
     {
-      "seriesKey": "ストロボ・エッジ",
+      "seriesKey": "徒然チルドレン",
       "n": "5"
     },
     {
@@ -670,10 +674,6 @@
     },
     {
       "seriesKey": "ギヴン",
-      "n": "5"
-    },
-    {
-      "seriesKey": "アオアシ",
       "n": "5"
     },
     {
@@ -1013,11 +1013,11 @@
       "n": "3"
     },
     {
-      "seriesKey": "僕の初恋をキミに捧ぐ",
+      "seriesKey": "Übel Blatt ～ユーベルブラット～",
       "n": "3"
     },
     {
-      "seriesKey": "Übel Blatt ～ユーベルブラット～",
+      "seriesKey": "僕の初恋をキミに捧ぐ",
       "n": "3"
     },
     {
@@ -1105,11 +1105,11 @@
       "n": "3"
     },
     {
-      "seriesKey": "パンドラハーツ",
+      "seriesKey": "ワールドトリガー",
       "n": "3"
     },
     {
-      "seriesKey": "ワールドトリガー",
+      "seriesKey": "パンドラハーツ",
       "n": "3"
     },
     {
@@ -1193,11 +1193,11 @@
       "n": "3"
     },
     {
-      "seriesKey": "監獄学園",
+      "seriesKey": "さんかれあ",
       "n": "3"
     },
     {
-      "seriesKey": "さんかれあ",
+      "seriesKey": "監獄学園",
       "n": "3"
     },
     {
@@ -1417,19 +1417,19 @@
       "n": "1"
     },
     {
-      "seriesKey": "疑似ハーレム",
-      "n": "1"
-    },
-    {
       "seriesKey": "正反対な君と僕",
       "n": "1"
     },
     {
-      "seriesKey": "惑星のさみだれ",
+      "seriesKey": "疑似ハーレム",
       "n": "1"
     },
     {
       "seriesKey": "あせとせっけん",
+      "n": "1"
+    },
+    {
+      "seriesKey": "惑星のさみだれ",
       "n": "1"
     },
     {
@@ -1499,6 +1499,6 @@
   ],
   "raw": {
     "rows": 370,
-    "rows_before_limit_at_least": 1925
+    "rows_before_limit_at_least": 1926
   }
 }
